@@ -9,3 +9,6 @@
 1. > ###    Admin can manage supervisors ( add, update, delete and list).
 1. > ###    Supervisor should be assigned to only one warehouse.
 1. > ###    Supervisor can request to increase or decrease the stock quantity of the product per warehouse, and this request should be approved by the admin.
+
+* #  Admin User:
+* #  Supervisor User:

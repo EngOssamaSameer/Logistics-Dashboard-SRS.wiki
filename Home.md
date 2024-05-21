@@ -1,5 +1,5 @@
-# ** Logistics Dashboard**
-**###  Actors(2types of users):**
+# Logistics Dashboard
+## Actors(2types of users):
 *   Admin
 *   Supervisor
-**# Requirements:**
+# Requirements:

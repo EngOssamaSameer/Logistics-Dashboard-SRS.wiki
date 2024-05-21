@@ -22,3 +22,6 @@
 1. > ###    See products related to the warehouse assigned to him.
 1. > ###    Send request to the admin with the increase or decrease stock quantity of a specific product.
 1. > ###    Show ahistory of stock requests related to his account only
+
+##  DatabaseModels:
+>   DBdesign (Schema) is required
